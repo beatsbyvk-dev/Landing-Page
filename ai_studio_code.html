@@ -1,0 +1,886 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DJ Vas — Open-Format DJ in Bengaluru</title>
+    <meta
+      name="description"
+      content="Open-format DJ sets in Bengaluru for weddings, clubs, corporate mixers, and private parties on a Traktor S2 & Mackie 16-channel setup."
+    />
+    <meta property="og:title" content="DJ Vas — Open-Format DJ in Bengaluru" />
+    <meta
+      property="og:description"
+      content="Open-format DJ sets in Bengaluru for weddings, clubs, corporate mixers, and private parties on a Traktor S2 & Mackie 16-channel setup."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Outfit:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              accent: '#F59E0B',
+              'light-primary': '#0037B0',
+              'light-on-primary': '#FFFFFF',
+              'light-primary-container': '#1D4ED8',
+              'light-surface': '#F7F9FB',
+              'light-surface-container-lowest': '#FFFFFF',
+              'light-surface-container-low': '#F2F4F6',
+              'light-surface-container': '#ECEEF0',
+              'light-surface-container-high': '#E6E8EA',
+              'light-on-surface': '#191C1E',
+              'light-on-surface-variant': '#434655',
+              'light-outline-variant': '#C4C5D7',
+              'light-error': '#BA1A1A',
+            },
+            fontFamily: {
+              display: ['"Fraunces"', 'Georgia', 'serif'],
+              headline: ['"Fraunces"', 'Georgia', 'serif'],
+              title: ['"Outfit"', 'system-ui', 'sans-serif'],
+              body: ['"Outfit"', 'system-ui', 'sans-serif'],
+              label: ['"Outfit"', 'system-ui', 'sans-serif'],
+              mono: ['"Space Mono"', 'ui-monospace', 'monospace'],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      [hidden] {
+        display: none !important;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto !important;
+        }
+      }
+    </style>
+  </head>
+  <body class="bg-light-surface text-light-on-surface font-body antialiased">
+    <div class="min-h-screen flex flex-col">
+      <!-- Sticky Header -->
+      <header class="sticky top-0 z-30 bg-light-surface/95 backdrop-blur-sm border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3.5 flex items-center justify-between gap-8">
+          <a
+            href="#top"
+            class="inline-flex items-center gap-2.5 whitespace-nowrap shrink-0 rounded focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary"
+          >
+            <span
+              aria-hidden="true"
+              class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-primary text-light-on-primary font-headline text-[15px] font-semibold shrink-0"
+              >V</span
+            >
+            <span class="font-headline text-[20px] leading-none font-semibold text-light-on-surface whitespace-nowrap shrink-0"
+              >DJ Vas</span
+            >
+          </a>
+
+          <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-8">
+            <a
+              href="#event-formats"
+              class="font-label text-[14px] font-medium text-light-on-surface-variant hover:text-light-primary hover:underline underline-offset-4 transition-colors duration-150 whitespace-nowrap shrink-0"
+              >Event Formats</a
+            >
+            <a
+              href="#rig-setup"
+              class="font-label text-[14px] font-medium text-light-on-surface-variant hover:text-light-primary hover:underline underline-offset-4 transition-colors duration-150 whitespace-nowrap shrink-0"
+              >Rig &amp; Setup</a
+            >
+            <a
+              href="#quote-request"
+              class="font-label text-[14px] font-medium text-light-on-surface-variant hover:text-light-primary hover:underline underline-offset-4 transition-colors duration-150 whitespace-nowrap shrink-0"
+              >Contact</a
+            >
+          </nav>
+
+          <div class="flex items-center shrink-0">
+            <a
+              href="#quote-request"
+              class="inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-5 py-2.5 font-label text-[14px] font-semibold whitespace-nowrap shrink-0 transition-colors duration-150 hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary"
+            >
+              Get a Quote
+            </a>
+          </div>
+        </div>
+      </header>
+
+      <main id="top" class="flex-1">
+        <!-- Hero Section -->
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 pt-10 md:pt-12 pb-10">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+            <div class="lg:col-span-7 flex flex-col gap-6">
+              <div class="inline-flex items-center gap-2 self-start">
+                <span class="font-mono text-[13px] leading-[18px] tracking-[0.04em] text-light-primary font-normal">
+                  OPEN FOR BENGALURU BOOKINGS
+                </span>
+              </div>
+
+              <h1 class="font-display font-bold text-[34px] leading-[38px] sm:text-[48px] sm:leading-[52px] md:text-[64px] md:leading-[68px] tracking-[-0.025em] text-light-on-surface text-balance">
+                Open-format sets built for Bengaluru nights.
+              </h1>
+
+              <p class="font-body text-[17px] md:text-[18px] leading-[28px] text-light-on-surface-variant max-w-prose text-pretty">
+                From small birthday and family parties to corporate mixers and club nights, DJ Vas plays live on a
+                Traktor S2 &amp; Mackie 16-channel setup at reasonable prices. Call or message directly to get a
+                quotation for your date.
+              </p>
+
+              <div class="flex flex-wrap items-center gap-4 pt-1">
+                <a
+                  href="tel:+919945196784"
+                  class="inline-flex items-center justify-center gap-2 rounded-full bg-light-primary text-light-on-primary px-6 py-3 font-label text-[15px] font-semibold whitespace-nowrap shrink-0 transition-colors duration-150 hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary"
+                >
+                  <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                  </svg>
+                  <span>Call +91 99451 96784</span>
+                </a>
+
+                <a
+                  href="#quote-request"
+                  class="inline-flex items-center justify-center rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant px-6 py-3 font-label text-[15px] font-semibold whitespace-nowrap shrink-0 transition-colors duration-150 hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary"
+                >
+                  Request a Quotation
+                </a>
+              </div>
+
+              <div class="pt-4 border-t border-light-outline-variant flex flex-col gap-2">
+                <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
+                  <span class="font-mono text-[13px] leading-[18px] text-light-on-surface-variant">BENGALURU:</span>
+                  <span class="font-label text-[13px] font-medium text-light-on-surface">Indiranagar</span>
+                  <span class="text-light-on-surface-variant" aria-hidden="true">·</span>
+                  <span class="font-label text-[13px] font-medium text-light-on-surface">Koramangala</span>
+                  <span class="text-light-on-surface-variant" aria-hidden="true">·</span>
+                  <span class="font-label text-[13px] font-medium text-light-on-surface">MG Road</span>
+                  <span class="text-light-on-surface-variant" aria-hidden="true">·</span>
+                  <span class="font-label text-[13px] font-medium text-light-on-surface">Whitefield &amp; Devanahalli</span>
+                </div>
+                <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
+                  <span class="font-mono text-[13px] leading-[18px] text-light-on-surface-variant">SETS IN:</span>
+                  <span class="font-label text-[13px] font-medium text-light-on-surface"
+                    >Hindi · Kannada · Tamil · Telugu · English</span
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5">
+              <div class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-4 shadow-sm flex flex-col gap-4">
+                <img
+                  src="https://lh3.googleusercontent.com/aida/ALJJyrB_GeL93UKYhO6-eSwiCI2aAHTlm7iVPRvK8ZRgASRFZhHoN9gHTsQWBtbHJk8iEw1sXh889v4NXhwx34_D19l3e2tJ5Z-1wW8Km2rZJXHqEaYw0k_VbocSwvYi2rjutHArhPg-mG01gOGZUW2Bp_X9ZMSMNbegFJ_0hPMwhW84fA3dWzKfdu8zZbQhK4zLqExojjstO12Z0MJoRZ-M9CynNYLTeBL5NWyihw8gfFzh5wwXHiTxmaZ9lg"
+                  alt="Traktor S2 DJ controller and studio headphones on a sunlit Bengaluru studio table"
+                  referrerpolicy="no-referrer"
+                  onerror="this.style.display='none';this.nextElementSibling.hidden=false;"
+                  class="w-full aspect-[4/3] object-cover rounded"
+                />
+                <div
+                  hidden
+                  class="w-full aspect-[4/3] rounded bg-gradient-to-br from-light-surface-container-low via-light-surface-container to-light-surface-container-high border border-light-outline-variant/60 flex flex-col items-center justify-center p-6 text-center gap-2"
+                >
+                  <span class="font-title text-[16px] font-semibold text-light-on-surface">Traktor S2 DJ Controller</span>
+                  <span class="font-body text-[13px] text-light-on-surface-variant">Sunlit Bengaluru studio rig</span>
+                </div>
+
+                <div class="flex items-center justify-between gap-4 px-1">
+                  <div class="flex flex-col">
+                    <span class="font-title text-[16px] leading-[24px] font-semibold text-light-on-surface"
+                      >Traktor S2 + Mackie 16-Ch</span
+                    >
+                    <span class="font-body text-[13px] leading-[18px] text-light-on-surface-variant"
+                      >Small to large parties · Reasonable prices</span
+                    >
+                  </div>
+                  <span class="font-mono text-[12px] leading-[16px] text-light-primary tabular-nums whitespace-nowrap shrink-0"
+                    >DIRECT BOOKING</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Event Formats -->
+        <section id="event-formats" class="max-w-7xl mx-auto px-4 sm:px-6 py-12 flex flex-col gap-8 scroll-mt-20">
+          <div class="flex flex-col gap-2 max-w-2xl">
+            <h2 class="font-headline text-[26px] leading-[32px] md:text-[34px] md:leading-[40px] tracking-[-0.012em] font-semibold text-light-on-surface text-balance">
+              Tailored for every room in Bengaluru.
+            </h2>
+            <p class="font-body text-[15px] leading-[22px] text-light-on-surface-variant text-pretty">
+              Select an event format below to pre-fill your booking quote with the right set pacing and setup notes.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+            <button
+              type="button"
+              data-event-select="Weddings & Sangeets"
+              data-default-note="Wedding / Sangeet set with entry cues and family floor-fillers."
+              aria-pressed="true"
+              class="event-format-card h-full text-left flex flex-col justify-between gap-4 rounded-xl bg-light-surface-container-lowest border-2 border-light-primary p-6 shadow-sm transition-colors duration-150 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary cursor-pointer"
+            >
+              <div class="flex flex-col gap-2.5">
+                <div class="flex items-center justify-between gap-2">
+                  <h3 class="font-title text-[16px] leading-[24px] font-semibold text-light-on-surface">
+                    Weddings &amp; Sangeets
+                  </h3>
+                  <svg class="w-4 h-4 text-light-primary shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14" /><path d="m12 5 7 7-7 7" />
+                  </svg>
+                </div>
+                <p class="font-body text-[15px] leading-[22px] text-light-on-surface-variant text-pretty">
+                  Choreographed entry cues, cocktail warm-ups, and multi-generational sangeet floor-fillers.
+                </p>
+              </div>
+              <span class="font-mono text-[13px] leading-[18px] text-light-on-surface-variant tabular-nums">3–6 HR SETS</span>
+            </button>
+
+            <button
+              type="button"
+              data-event-select="Clubs & Nightlife"
+              data-default-note="Club / rooftop set with warm-up to peak-hour progression."
+              aria-pressed="false"
+              class="event-format-card h-full text-left flex flex-col justify-between gap-4 rounded-xl bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary p-6 shadow-sm transition-colors duration-150 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary cursor-pointer"
+            >
+              <div class="flex flex-col gap-2.5">
+                <div class="flex items-center justify-between gap-2">
+                  <h3 class="font-title text-[16px] leading-[24px] font-semibold text-light-on-surface">
+                    Clubs &amp; Nightlife
+                  </h3>
+                  <svg class="w-4 h-4 text-light-primary shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14" /><path d="m12 5 7 7-7 7" />
+                  </svg>
+                </div>
+                <p class="font-body text-[15px] leading-[22px] text-light-on-surface-variant text-pretty">
+                  Tight warm-up or peak-hour sets for brewpubs, rooftops, and club nights across the city.
+                </p>
+              </div>
+              <span class="font-mono text-[13px] leading-[18px] text-light-on-surface-variant tabular-nums">2–4 HR SETS</span>
+            </button>
+
+            <button
+              type="button"
+              data-event-select="Corporate & Brand Events"
+              data-default-note="Corporate mixer / offsite set with balanced background-to-dance pacing."
+              aria-pressed="false"
+              class="event-format-card h-full text-left flex flex-col justify-between gap-4 rounded-xl bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary p-6 shadow-sm transition-colors duration-150 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary cursor-pointer"
+            >
+              <div class="flex flex-col gap-2.5">
+                <div class="flex items-center justify-between gap-2">
+                  <h3 class="font-title text-[16px] leading-[24px] font-semibold text-light-on-surface">
+                    Corporate &amp; Brand
+                  </h3>
+                  <svg class="w-4 h-4 text-light-primary shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14" /><path d="m12 5 7 7-7 7" />
+                  </svg>
+                </div>
+                <p class="font-body text-[15px] leading-[22px] text-light-on-surface-variant text-pretty">
+                  Product launches, tech offsites, and networking mixers with polished volume control.
+                </p>
+              </div>
+              <span class="font-mono text-[13px] leading-[18px] text-light-on-surface-variant tabular-nums">2–5 HR SETS</span>
+            </button>
+
+            <button
+              type="button"
+              data-event-select="Private House Party"
+              data-default-note="Private house / terrace party with custom playlist focus."
+              aria-pressed="false"
+              class="event-format-card h-full text-left flex flex-col justify-between gap-4 rounded-xl bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary p-6 shadow-sm transition-colors duration-150 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary cursor-pointer"
+            >
+              <div class="flex flex-col gap-2.5">
+                <div class="flex items-center justify-between gap-2">
+                  <h3 class="font-title text-[16px] leading-[24px] font-semibold text-light-on-surface">
+                    Private Parties
+                  </h3>
+                  <svg class="w-4 h-4 text-light-primary shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14" /><path d="m12 5 7 7-7 7" />
+                  </svg>
+                </div>
+                <p class="font-body text-[15px] leading-[22px] text-light-on-surface-variant text-pretty">
+                  Milestone birthdays, villa weekends, and terrace gatherings with your custom tracklist.
+                </p>
+              </div>
+              <span class="font-mono text-[13px] leading-[18px] text-light-on-surface-variant tabular-nums">3–5 HR SETS</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- Rig & Setup -->
+        <section id="rig-setup" class="bg-light-surface-container-low border-y border-light-outline-variant py-12 scroll-mt-20">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+            <div class="lg:col-span-6">
+              <div class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-4 shadow-sm">
+                <img
+                  src="https://lh3.googleusercontent.com/aida/ALJJyrANecqjAohKPXGtfRGDuaI813WRzRc_hT1jkYQuRQxPy6xU2ftlIz7ZxpY8r0ZinW4aDo9_lXlJPP9zZloE_O6AYrIjOcekLFgSQjUa-37R7dmSaJx_o3_DVxejsdWMTXzKg5qdxhC-f2z2GjnRH0JsUdtQw_h295JmEtaoX3Sl4LHNNFNzud8twtDUFK7EFYIICQesewPhauqh6lQYk1KPe-PTjR0nRAIFxO_EuYIOAtff6DzVyvRJdbHCTA"
+                  alt="Mackie 16-channel analog audio mixing console on a studio table"
+                  referrerpolicy="no-referrer"
+                  onerror="this.style.display='none';this.nextElementSibling.hidden=false;"
+                  class="w-full aspect-video object-cover rounded"
+                />
+                <div
+                  hidden
+                  class="w-full aspect-video rounded bg-gradient-to-br from-light-surface-container-low via-light-surface-container to-light-surface-container-high border border-light-outline-variant/60 flex flex-col items-center justify-center p-6 text-center gap-2"
+                >
+                  <span class="font-title text-[16px] font-semibold text-light-on-surface"
+                    >Mackie 16-Channel Analog Console</span
+                  >
+                  <span class="font-body text-[13px] text-light-on-surface-variant"
+                    >Clean routing &amp; venue handoffs</span
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-6 flex flex-col gap-6">
+              <div class="flex flex-col gap-2">
+                <span class="font-mono text-[13px] leading-[18px] text-light-primary">NEW SEASON · COMPACT RIG</span>
+                <h2 class="font-headline text-[26px] leading-[32px] md:text-[34px] md:leading-[40px] tracking-[-0.012em] font-semibold text-light-on-surface text-balance">
+                  Prepared like a headliner, priced for a debut season.
+                </h2>
+                <p class="font-body text-[15px] leading-[22px] text-light-on-surface-variant text-pretty">
+                  Starting out means every booking matters more. You get full attention to your playlist, early
+                  soundcheck arrival, and direct pricing with zero agency markup.
+                </p>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <article class="flex flex-col gap-2 rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-4">
+                  <div class="flex items-center gap-2">
+                    <svg class="w-5 h-5 text-light-primary shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect width="16" height="20" x="4" y="2" rx="2" /><circle cx="12" cy="14" r="4" /><path d="M12 6h.01" />
+                    </svg>
+                    <h3 class="font-title text-[16px] leading-[24px] font-semibold text-light-on-surface">
+                      Traktor S2 + Mackie 16-Ch
+                    </h3>
+                  </div>
+                  <p class="font-body text-[13px] leading-[18px] text-light-on-surface-variant">
+                    Traktor Kontrol S2 paired with a 16-channel Mackie mixer for crisp routing, live mics, and clean venue
+                    handoffs.
+                  </p>
+                </article>
+
+                <article class="flex flex-col gap-2 rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-4">
+                  <div class="flex items-center gap-2">
+                    <svg class="w-5 h-5 text-light-primary shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M21 15V6" /><path d="M18.5 18a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z" /><path d="M12 12H3" /><path d="M16 6H3" /><path d="M12 18H3" />
+                    </svg>
+                    <h3 class="font-title text-[16px] leading-[24px] font-semibold text-light-on-surface">
+                      1-on-1 Music Brief
+                    </h3>
+                  </div>
+                  <p class="font-body text-[13px] leading-[18px] text-light-on-surface-variant">
+                    Share your must-play tracks and do-not-play list ahead of the event.
+                  </p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Booking Quote Request -->
+        <section id="quote-request" class="max-w-7xl mx-auto px-4 sm:px-6 py-12 scroll-mt-20">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+            <div class="lg:col-span-5 flex flex-col gap-6">
+              <div class="flex flex-col gap-2">
+                <span class="font-mono text-[13px] leading-[18px] text-light-primary">BOOKING INQUIRY</span>
+                <h2 class="font-headline text-[26px] leading-[32px] md:text-[34px] md:leading-[40px] tracking-[-0.012em] font-semibold text-light-on-surface text-balance">
+                  Request a booking quote.
+                </h2>
+                <p class="font-body text-[15px] leading-[22px] text-light-on-surface-variant text-pretty">
+                  Tell DJ Vas about your date, venue area in Bengaluru, and the energy you want. You will receive a
+                  clear quote and availability confirmation within 12 hours.
+                </p>
+              </div>
+
+              <div class="flex flex-col gap-3">
+                <span class="font-label text-[13px] leading-[18px] font-medium text-light-on-surface"
+                  >Tap vibes to include in your quote:</span
+                >
+                <div class="flex flex-wrap items-center gap-2">
+                  <button
+                    type="button"
+                    aria-pressed="false"
+                    data-vibe-chip="Afro-House"
+                    class="vibe-chip inline-flex items-center gap-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low px-4 py-2 font-label text-[13px] leading-[18px] font-medium whitespace-nowrap shrink-0 transition-colors duration-150 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary cursor-pointer"
+                  >
+                    Afro-House
+                  </button>
+                  <button
+                    type="button"
+                    aria-pressed="false"
+                    data-vibe-chip="Bollywood & Commercial"
+                    class="vibe-chip inline-flex items-center gap-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low px-4 py-2 font-label text-[13px] leading-[18px] font-medium whitespace-nowrap shrink-0 transition-colors duration-150 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary cursor-pointer"
+                  >
+                    Bollywood &amp; Commercial
+                  </button>
+                  <button
+                    type="button"
+                    aria-pressed="false"
+                    data-vibe-chip="Hip-Hop & R&B"
+                    class="vibe-chip inline-flex items-center gap-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low px-4 py-2 font-label text-[13px] leading-[18px] font-medium whitespace-nowrap shrink-0 transition-colors duration-150 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary cursor-pointer"
+                  >
+                    Hip-Hop &amp; R&amp;B
+                  </button>
+                  <button
+                    type="button"
+                    aria-pressed="false"
+                    data-vibe-chip="Melodic Techno"
+                    class="vibe-chip inline-flex items-center gap-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low px-4 py-2 font-label text-[13px] leading-[18px] font-medium whitespace-nowrap shrink-0 transition-colors duration-150 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary cursor-pointer"
+                  >
+                    Melodic Techno
+                  </button>
+                  <button
+                    type="button"
+                    aria-pressed="false"
+                    data-vibe-chip="Retro & 90s"
+                    class="vibe-chip inline-flex items-center gap-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low px-4 py-2 font-label text-[13px] leading-[18px] font-medium whitespace-nowrap shrink-0 transition-colors duration-150 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary cursor-pointer"
+                  >
+                    Retro &amp; 90s
+                  </button>
+                </div>
+              </div>
+
+              <div class="rounded-xl bg-light-surface-container-low border border-light-outline-variant p-4 flex flex-col gap-3">
+                <div class="flex flex-col gap-1">
+                  <span class="font-title text-[16px] leading-[24px] font-semibold text-light-on-surface"
+                    >Contact directly for a quotation</span
+                  >
+                  <p class="font-body text-[13px] leading-[18px] text-light-on-surface-variant text-pretty">
+                    Call or WhatsApp with your event date, Bengaluru area, and party size for a quick quote at
+                    reasonable prices.
+                  </p>
+                </div>
+                <div class="pt-2 border-t border-light-outline-variant flex flex-col gap-2">
+                  <a
+                    href="tel:+919945196784"
+                    class="inline-flex items-center gap-2 font-mono text-[13px] leading-[18px] text-light-primary hover:underline w-fit"
+                  >
+                    <span>+91 99451 96784</span>
+                  </a>
+                  <a
+                    href="mailto:vionproto@gmail.com"
+                    class="inline-flex items-center gap-2 font-mono text-[13px] leading-[18px] text-light-primary hover:underline w-fit"
+                  >
+                    <span>vionproto@gmail.com</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-7">
+              <form
+                id="booking-quote-form"
+                novalidate
+                class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-6 md:p-8 shadow-sm flex flex-col gap-6"
+              >
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                  <label class="flex flex-col gap-1.5">
+                    <span class="font-label text-[13px] leading-[18px] font-medium text-light-on-surface">Your name</span>
+                    <input
+                      id="quote-name"
+                      type="text"
+                      required
+                      placeholder="e.g. Ananya Rao"
+                      class="w-full rounded bg-light-surface-container-lowest border border-light-outline-variant px-4 py-2.5 font-body text-[15px] leading-[22px] text-light-on-surface placeholder:text-light-on-surface-variant/75 focus:outline-none focus:border-light-primary focus:ring-2 focus:ring-light-primary/20"
+                    />
+                    <span id="err-name" hidden class="font-body text-[12px] text-light-error"></span>
+                  </label>
+
+                  <label class="flex flex-col gap-1.5">
+                    <span class="font-label text-[13px] leading-[18px] font-medium text-light-on-surface"
+                      >Email or WhatsApp</span
+                    >
+                    <input
+                      id="quote-contact"
+                      type="text"
+                      required
+                      placeholder="ananya@studio.in or +91 98..."
+                      class="w-full rounded bg-light-surface-container-lowest border border-light-outline-variant px-4 py-2.5 font-body text-[15px] leading-[22px] text-light-on-surface placeholder:text-light-on-surface-variant/75 focus:outline-none focus:border-light-primary focus:ring-2 focus:ring-light-primary/20"
+                    />
+                    <span id="err-contact" hidden class="font-body text-[12px] text-light-error"></span>
+                  </label>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                  <label class="flex flex-col gap-1.5">
+                    <span class="font-label text-[13px] leading-[18px] font-medium text-light-on-surface"
+                      >Event type</span
+                    >
+                    <select
+                      id="quote-event-type"
+                      class="w-full rounded bg-light-surface-container-lowest border border-light-outline-variant px-4 py-2.5 font-body text-[15px] leading-[22px] text-light-on-surface focus:outline-none focus:border-light-primary focus:ring-2 focus:ring-light-primary/20"
+                    >
+                      <option value="Weddings & Sangeets">Weddings &amp; Sangeets</option>
+                      <option value="Clubs & Nightlife">Clubs &amp; Nightlife</option>
+                      <option value="Corporate & Brand Events">Corporate &amp; Brand Events</option>
+                      <option value="Private House Party">Private House Party</option>
+                    </select>
+                  </label>
+
+                  <label class="flex flex-col gap-1.5">
+                    <span class="font-label text-[13px] leading-[18px] font-medium text-light-on-surface"
+                      >Event date</span
+                    >
+                    <input
+                      id="quote-date"
+                      type="date"
+                      required
+                      class="w-full rounded bg-light-surface-container-lowest border border-light-outline-variant px-4 py-2.5 font-body text-[15px] leading-[22px] text-light-on-surface tabular-nums focus:outline-none focus:border-light-primary focus:ring-2 focus:ring-light-primary/20"
+                    />
+                    <span id="err-date" hidden class="font-body text-[12px] text-light-error"></span>
+                  </label>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                  <label class="flex flex-col gap-1.5">
+                    <span class="font-label text-[13px] leading-[18px] font-medium text-light-on-surface"
+                      >Bengaluru area or venue</span
+                    >
+                    <input
+                      id="quote-venue"
+                      type="text"
+                      placeholder="e.g. Indiranagar 100ft Rd"
+                      class="w-full rounded bg-light-surface-container-lowest border border-light-outline-variant px-4 py-2.5 font-body text-[15px] leading-[22px] text-light-on-surface placeholder:text-light-on-surface-variant/75 focus:outline-none focus:border-light-primary focus:ring-2 focus:ring-light-primary/20"
+                    />
+                  </label>
+
+                  <label class="flex flex-col gap-1.5">
+                    <span class="font-label text-[13px] leading-[18px] font-medium text-light-on-surface"
+                      >Estimated guest count</span
+                    >
+                    <input
+                      id="quote-guests"
+                      type="number"
+                      min="10"
+                      placeholder="e.g. 120"
+                      class="w-full rounded bg-light-surface-container-lowest border border-light-outline-variant px-4 py-2.5 font-body text-[15px] leading-[22px] text-light-on-surface placeholder:text-light-on-surface-variant/75 tabular-nums focus:outline-none focus:border-light-primary focus:ring-2 focus:ring-light-primary/20"
+                    />
+                    <span id="err-guests" hidden class="font-body text-[12px] text-light-error"></span>
+                  </label>
+                </div>
+
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-label text-[13px] leading-[18px] font-medium text-light-on-surface"
+                    >Music vibe &amp; setup notes</span
+                  >
+                  <textarea
+                    id="quote-notes"
+                    rows="3"
+                    placeholder="Share preferred genres, set duration, or whether PA speakers are needed..."
+                    class="w-full rounded bg-light-surface-container-lowest border border-light-outline-variant px-4 py-2.5 font-body text-[15px] leading-[22px] text-light-on-surface placeholder:text-light-on-surface-variant/75 focus:outline-none focus:border-light-primary focus:ring-2 focus:ring-light-primary/20"
+                  ></textarea>
+                </label>
+
+                <div class="flex flex-wrap items-center justify-between gap-4 pt-1">
+                  <span class="font-body text-[13px] leading-[18px] text-light-on-surface-variant"
+                    >Direct inquiry · No agency fees</span
+                  >
+                  <button
+                    type="submit"
+                    class="inline-flex items-center justify-center gap-2 rounded-full bg-light-primary text-light-on-primary px-6 py-3 font-label text-[15px] font-semibold whitespace-nowrap shrink-0 transition-colors duration-150 hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary cursor-pointer"
+                  >
+                    <span>Request a Booking Quote</span>
+                  </button>
+                </div>
+
+                <div
+                  id="quote-confirmation"
+                  hidden
+                  role="status"
+                  aria-live="polite"
+                  class="rounded-xl bg-light-surface-container-low border border-light-primary p-4 flex flex-col gap-3"
+                >
+                  <div class="flex flex-col gap-1">
+                    <span class="font-title text-[16px] leading-[24px] font-semibold text-light-on-surface"
+                      >Quote request received for DJ Vas</span
+                    >
+                    <p id="quote-confirmation-detail" class="font-body text-[13px] leading-[18px] text-light-on-surface-variant"></p>
+                  </div>
+                  <div class="flex flex-wrap items-center gap-3">
+                    <button
+                      type="button"
+                      id="copy-summary-btn"
+                      class="inline-flex items-center gap-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant px-3.5 py-1.5 font-label text-[12px] font-semibold text-light-on-surface hover:bg-light-surface-container transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+                    >
+                      Copy Summary
+                    </button>
+                    <a
+                      id="mailto-summary-link"
+                      href="mailto:vionproto@gmail.com"
+                      class="inline-flex items-center gap-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant px-3.5 py-1.5 font-label text-[12px] font-semibold text-light-primary hover:bg-light-surface-container transition-colors whitespace-nowrap shrink-0"
+                    >
+                      Send via Email
+                    </a>
+                    <button
+                      type="button"
+                      id="dismiss-quote-btn"
+                      class="font-label text-[12px] font-medium text-light-on-surface-variant hover:text-light-on-surface underline underline-offset-4 ml-auto cursor-pointer"
+                    >
+                      Dismiss
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Footer -->
+      <footer class="bg-light-surface-container-lowest border-t border-light-outline-variant py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+          <div class="flex flex-col gap-1">
+            <span class="font-headline text-[20px] leading-[28px] font-semibold text-light-on-surface">DJ Vas</span>
+            <span class="font-body text-[13px] leading-[18px] text-light-on-surface-variant"
+              >Exclusive for Bengaluru · Hindi · Kannada · Tamil · Telugu · English</span
+            >
+          </div>
+          <div class="flex flex-wrap items-center gap-6">
+            <a href="tel:+919945196784" class="font-mono text-[13px] leading-[18px] text-light-primary hover:underline"
+              >+91 99451 96784</a
+            >
+            <a
+              href="mailto:vionproto@gmail.com"
+              class="font-mono text-[13px] leading-[18px] text-light-primary hover:underline"
+              >vionproto@gmail.com</a
+            >
+            <a
+              href="#event-formats"
+              class="font-label text-[13px] leading-[18px] font-medium text-light-on-surface-variant hover:text-light-primary"
+              >Event Formats</a
+            >
+            <a
+              href="#quote-request"
+              class="font-label text-[13px] leading-[18px] font-medium text-light-on-surface-variant hover:text-light-primary"
+              >Request a Quote</a
+            >
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script>
+      (function () {
+        var STORAGE_KEY = 'dj_vas_last_quote';
+        var selectedVibes = [];
+        var formatCards = document.querySelectorAll('.event-format-card');
+        var vibeChips = document.querySelectorAll('.vibe-chip');
+        var eventSelect = document.getElementById('quote-event-type');
+        var dateInput = document.getElementById('quote-date');
+        var notesField = document.getElementById('quote-notes');
+        var form = document.getElementById('booking-quote-form');
+        var confirmation = document.getElementById('quote-confirmation');
+        var confirmationDetail = document.getElementById('quote-confirmation-detail');
+        var copyBtn = document.getElementById('copy-summary-btn');
+        var mailtoLink = document.getElementById('mailto-summary-link');
+        var dismissBtn = document.getElementById('dismiss-quote-btn');
+
+        dateInput.min = new Date().toISOString().split('T')[0];
+
+        var defaultNotesList = Array.from(formatCards).map(function (c) {
+          return c.getAttribute('data-default-note');
+        });
+
+        function syncVibesIntoNotes() {
+          var lines = notesField.value
+            .split('\n')
+            .filter(function (line) {
+              return line.indexOf('Requested vibes:') !== 0;
+            });
+          var body = lines.join('\n').trim();
+          if (selectedVibes.length === 0) {
+            notesField.value = body;
+            return;
+          }
+          var prefix = 'Requested vibes: ' + selectedVibes.join(', ') + '.';
+          notesField.value = body ? prefix + '\n' + body : prefix;
+        }
+
+        formatCards.forEach(function (card) {
+          card.addEventListener('click', function () {
+            var type = card.getAttribute('data-event-select');
+            var defNote = card.getAttribute('data-default-note');
+            eventSelect.value = type;
+
+            formatCards.forEach(function (other) {
+              var active = other === card;
+              other.setAttribute('aria-pressed', active ? 'true' : 'false');
+              other.classList.toggle('border-2', active);
+              other.classList.toggle('border-light-primary', active);
+              other.classList.toggle('border', !active);
+              other.classList.toggle('border-light-outline-variant', !active);
+            });
+
+            var lines = notesField.value.split('\n').filter(function (line) {
+              return defaultNotesList.indexOf(line.trim()) === -1;
+            });
+            var nonVibe = lines.filter(function (line) {
+              return line.indexOf('Requested vibes:') !== 0 && line.trim() !== '';
+            });
+            var vibeLine = lines.find(function (line) {
+              return line.indexOf('Requested vibes:') === 0;
+            });
+            if (nonVibe.length === 0) {
+              notesField.value = [vibeLine, defNote].filter(Boolean).join('\n');
+            }
+
+            document.getElementById('quote-request').scrollIntoView({ behavior: 'smooth' });
+          });
+        });
+
+        vibeChips.forEach(function (chip) {
+          chip.addEventListener('click', function () {
+            var vibe = chip.getAttribute('data-vibe-chip');
+            var idx = selectedVibes.indexOf(vibe);
+            var isActive = idx === -1;
+            if (isActive) {
+              selectedVibes.push(vibe);
+            } else {
+              selectedVibes.splice(idx, 1);
+            }
+            chip.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+            chip.classList.toggle('bg-light-primary', isActive);
+            chip.classList.toggle('text-light-on-primary', isActive);
+            chip.classList.toggle('border-light-primary', isActive);
+            chip.classList.toggle('bg-light-surface-container-lowest', !isActive);
+            chip.classList.toggle('text-light-on-surface', !isActive);
+            chip.classList.toggle('border-light-outline-variant', !isActive);
+            syncVibesIntoNotes();
+          });
+        });
+
+        function buildSummary(q) {
+          var lines = [
+            'Booking Inquiry for DJ Vas',
+            'Name: ' + q.name,
+            'Contact: ' + q.contact,
+            'Event Type: ' + q.eventType,
+            'Date: ' + q.date,
+            'Bengaluru Venue/Area: ' + q.venue,
+          ];
+          if (q.guests) lines.push('Estimated Guests: ' + q.guests);
+          if (q.vibes && q.vibes.length) lines.push('Vibes: ' + q.vibes.join(', '));
+          if (q.notes) lines.push('Notes: ' + q.notes);
+          return lines.join('\n');
+        }
+
+        function showConfirmation(q) {
+          confirmationDetail.textContent =
+            'Thanks ' +
+            q.name +
+            ' — DJ Vas will send a tailored ' +
+            q.eventType +
+            ' quote for ' +
+            q.venue +
+            ' (' +
+            q.date +
+            ') within 12 hours.';
+          var summary = buildSummary(q);
+          mailtoLink.href =
+            'mailto:vionproto@gmail.com?subject=' +
+            encodeURIComponent('DJ Vas Booking Quote — ' + q.eventType + ' (' + q.date + ')') +
+            '&body=' +
+            encodeURIComponent(summary);
+          copyBtn.onclick = function () {
+            if (navigator.clipboard) {
+              navigator.clipboard.writeText(summary).then(function () {
+                copyBtn.textContent = 'Summary Copied';
+                setTimeout(function () {
+                  copyBtn.textContent = 'Copy Summary';
+                }, 2000);
+              });
+            }
+          };
+          confirmation.hidden = false;
+        }
+
+        function setErr(id, msg) {
+          var el = document.getElementById(id);
+          if (msg) {
+            el.textContent = msg;
+            el.hidden = false;
+          } else {
+            el.textContent = '';
+            el.hidden = true;
+          }
+        }
+
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var name = document.getElementById('quote-name').value.trim();
+          var contact = document.getElementById('quote-contact').value.trim();
+          var date = dateInput.value;
+          var venue = document.getElementById('quote-venue').value.trim() || 'Bengaluru';
+          var guests = document.getElementById('quote-guests').value.trim();
+
+          var valid = true;
+          if (name.length < 2) {
+            setErr('err-name', 'Please enter your name.');
+            valid = false;
+          } else {
+            setErr('err-name', '');
+          }
+
+          var emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(contact);
+          var phoneOk = /^\d{10,15}$/.test(contact.replace(/[\s\-+().]/g, ''));
+          if (!emailOk && !phoneOk) {
+            setErr('err-contact', 'Enter a valid email address or 10-digit WhatsApp number.');
+            valid = false;
+          } else {
+            setErr('err-contact', '');
+          }
+
+          if (!date) {
+            setErr('err-date', 'Please select an event date.');
+            valid = false;
+          } else {
+            setErr('err-date', '');
+          }
+
+          if (guests !== '' && (isNaN(Number(guests)) || Number(guests) < 10)) {
+            setErr('err-guests', 'Guest count must be at least 10.');
+            valid = false;
+          } else {
+            setErr('err-guests', '');
+          }
+
+          if (!valid) return;
+
+          var quote = {
+            name: name,
+            contact: contact,
+            eventType: eventSelect.value,
+            date: date,
+            venue: venue,
+            guests: guests,
+            notes: notesField.value.trim(),
+            vibes: selectedVibes.slice(),
+          };
+          try {
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(quote));
+          } catch (_) {}
+          showConfirmation(quote);
+        });
+
+        dismissBtn.addEventListener('click', function () {
+          confirmation.hidden = true;
+          try {
+            localStorage.removeItem(STORAGE_KEY);
+          } catch (_) {}
+        });
+
+        try {
+          var saved = localStorage.getItem(STORAGE_KEY);
+          if (saved) showConfirmation(JSON.parse(saved));
+        } catch (_) {}
+      })();
+    </script>
+  </body>
+</html>
